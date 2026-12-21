@@ -2,6 +2,8 @@
 
 A responsive portfolio featuring professional experience, skills, education, and projects including Northstar and Airbnb NYC Tableau analysis. It also includes a personal section with Himaja's supplied graduation and New York photos.
 
+Link To Portfolio - https://sirasanambeti1718.github.io/himaja-portfolio/#work
+
 ## Publish with GitHub Pages
 1. Upload `index.html`, `styles.css`, and the complete `assets` folder to the root of a public GitHub repository.
 2. Open Settings → Pages.
